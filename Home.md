@@ -1,0 +1,40 @@
+Tasks:
+- [X] discover helm-docs
+- [X] discover Go-templates
+- [X] discover Masterminds/sprig which is the comments parser used in helm-docs
+- [X] take a decision of working on helm-docs or start from scratch
+- [X] implement the basic comments parser for yaml file
+- [X] adding the ability to handle array comment
+- [X] adding the ability to handle config maps
+- [X] extract the custom CSS for each element
+- [X] extract the target position for transfer elements
+- [X] convert the file to one table
+- [X] divide the file into sections based on indentation
+- [X] convert the description to markdown
+- [X] apply custom CSS for the tables and elements
+- [X] render the main templates of helm-docs
+- [X] adding the ability to transfer elements of tables
+- [X] convert from markdown to HTML tables
+- [X] add the ability to order the tables inside sections
+- [X] adding command line parameters
+- [X] adding the main 8 flags that exist on helm-docs
+- [X] implement the chart finder
+- [X] implement the .helmignore finder
+- [X] implement the .helmignore logic
+- [X] parse the .gotmp files and convert its templates into real values
+- [X] unit testing
+- [X] end-testing
+- [X] documentations
+- [X] Readme
+- [X] main branch pipeline
+- [X] release branch pipeline
+- [X] Upload the package into pypl
+- [ ] make the package available into pip
+- [ ] adding docker installation
+- [ ] add pre-commit configuration
+- [ ] Ignoring Elements
+- [ ] File Inclusion: Enables loading different files inside the Go template for more fle ibility.
+- [ ] Direct Go Template Rendering
+- [ ] Column Navigation
+- [ ] Default Values
+- [ ] verify the installation on different platform
