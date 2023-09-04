@@ -29,8 +29,8 @@ Tasks:
 - [X] main branch pipeline
 - [X] release branch pipeline
 - [X] Upload the package into pypl
-- [ ] make the package available into pip
-- [ ] adding docker installation
+- [X] make the package available into pip
+- [X] adding docker installation
 - [ ] add pre-commit configuration
 - [ ] Ignoring Elements
 - [ ] File Inclusion: Enables loading different files inside the Go template for more fle ibility.
