@@ -33,6 +33,6 @@ Tasks:
 - [X] adding docker installation
 - [ ] add pre-commit configuration
 - [X] Ignoring Elements
-- [ ] Column Navigation
+- [X] Column Navigation
 - [X] Default Values
 - [X] verify the installation on different platform
