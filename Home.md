@@ -32,7 +32,7 @@ Tasks:
 - [X] make the package available into pip
 - [X] adding docker installation
 - [ ] add pre-commit configuration
-- [ ] Ignoring Elements
+- [X] Ignoring Elements
 - [ ] File Inclusion: Enables loading different files inside the Go template for more fle ibility.
 - [ ] Direct Go Template Rendering
 - [ ] Column Navigation
