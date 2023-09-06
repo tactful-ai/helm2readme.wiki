@@ -33,8 +33,6 @@ Tasks:
 - [X] adding docker installation
 - [ ] add pre-commit configuration
 - [X] Ignoring Elements
-- [ ] File Inclusion: Enables loading different files inside the Go template for more fle ibility.
-- [ ] Direct Go Template Rendering
 - [ ] Column Navigation
 - [X] Default Values
 - [X] verify the installation on different platform
