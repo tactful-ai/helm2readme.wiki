@@ -31,7 +31,8 @@ Tasks:
 - [X] Upload the package into pypl
 - [X] make the package available into pip
 - [X] adding docker installation
-- [ ] add pre-commit configuration
+- [X] add pre-commit configuration (closed since it need to be customized based on each user requirement)
+- [X] run direct Go Template (closed since no library support running direct go template and there is no need for implement full library for this feature)
 - [X] Ignoring Elements
 - [X] Column Navigation
 - [X] Default Values
