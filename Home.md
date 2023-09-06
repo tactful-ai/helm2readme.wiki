@@ -37,4 +37,4 @@ Tasks:
 - [ ] Direct Go Template Rendering
 - [ ] Column Navigation
 - [X] Default Values
-- [ ] verify the installation on different platform
+- [X] verify the installation on different platform
