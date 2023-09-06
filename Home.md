@@ -36,5 +36,5 @@ Tasks:
 - [ ] File Inclusion: Enables loading different files inside the Go template for more fle ibility.
 - [ ] Direct Go Template Rendering
 - [ ] Column Navigation
-- [ ] Default Values
+- [X] Default Values
 - [ ] verify the installation on different platform
